@@ -43,6 +43,11 @@ section{padding:1.2rem 0}
 h2{font-size:clamp(1.6rem,3.5vw,2.2rem);font-weight:600;margin-bottom:1rem}
 h2::before{content:"";display:block;width:2.5rem;height:3px;background:var(--accent);border-radius:2px;margin-bottom:.9rem}
 .card p+p{margin-top:1rem}
+.art{width:100%;height:auto;max-height:480px;border-radius:14px;background:color-mix(in srgb,var(--accent) 9%,var(--card));display:block}
+.f-card{fill:var(--card)}.f-acc{fill:var(--accent)}.f-mut{fill:var(--muted)}
+.s-acc{stroke:var(--accent)}.s-line{stroke:var(--line)}.s-mut{stroke:var(--muted)}
+.art .s-line{stroke-width:1.5}.art text.t{fill:var(--muted);font:500 14px Inter,sans-serif;stroke:none}
+.art line.s-acc,.art path.s-acc{stroke:var(--accent)}
 footer{padding:3rem 0 4rem;text-align:center;color:var(--muted);font-size:.9rem}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
 .reveal.in{opacity:1;transform:none}
@@ -93,21 +98,48 @@ footer{padding:3rem 0 4rem;text-align:center;color:var(--muted);font-size:.9rem}
  </div></section>
 
  <section class="reveal"><div class="card">
-  <img src="assets/images/image04.jpg" alt="Illustration of data analytics" loading="lazy" width="1024" height="1024">
+  <svg class="art" viewBox="0 0 400 400" role="img" aria-label="Illustration of an analytics dashboard with KPI tiles, a bar chart, a donut chart and a trend line" xmlns="http://www.w3.org/2000/svg">
+<rect x="28" y="38" width="344" height="326" rx="16" class="f-card s-line"/>
+<circle cx="50" cy="60" r="4" class="f-mut"/><circle cx="64" cy="60" r="4" class="f-mut" opacity=".6"/><circle cx="78" cy="60" r="4" class="f-mut" opacity=".3"/>
+<rect x="48" y="86" width="96" height="56" rx="10" class="f-card s-line"/><rect x="58" y="98" width="36" height="6" rx="3" class="f-mut" opacity=".5"/><rect x="58" y="114" width="56" height="14" rx="4" class="f-acc"/><rect x="152" y="86" width="96" height="56" rx="10" class="f-card s-line"/><rect x="162" y="98" width="36" height="6" rx="3" class="f-mut" opacity=".5"/><rect x="162" y="114" width="44" height="14" rx="4" class="f-acc"/><rect x="256" y="86" width="96" height="56" rx="10" class="f-card s-line"/><rect x="266" y="98" width="36" height="6" rx="3" class="f-mut" opacity=".5"/><rect x="266" y="114" width="64" height="14" rx="4" class="f-acc"/>
+<rect x="48" y="156" width="160" height="196" rx="10" class="f-card s-line"/><rect x="52" y="298" width="12" height="40" rx="3" class="f-acc" opacity="0.35"/><rect x="72" y="268" width="12" height="70" rx="3" class="f-acc" opacity="0.46"/><rect x="92" y="283" width="12" height="55" rx="3" class="f-acc" opacity="0.57"/><rect x="112" y="243" width="12" height="95" rx="3" class="f-acc" opacity="0.68"/><rect x="132" y="258" width="12" height="80" rx="3" class="f-acc" opacity="0.78"/><rect x="152" y="218" width="12" height="120" rx="3" class="f-acc" opacity="0.89"/><rect x="172" y="233" width="12" height="105" rx="3" class="f-acc" opacity="1.00"/>
+<line x1="52" y1="338" x2="196" y2="338" class="s-line"/>
+<rect x="216" y="156" width="136" height="100" rx="10" class="f-card s-line"/>
+<circle cx="284" cy="206" r="32" fill="none" class="s-line" stroke-width="12"/>
+<circle cx="284" cy="206" r="32" fill="none" class="s-acc" stroke-width="12" stroke-linecap="round" stroke-dasharray="130 201" transform="rotate(-90 284 206)"/>
+<rect x="216" y="266" width="136" height="86" rx="10" class="f-card s-line"/>
+<polyline points="228,332 254,312 276,320 304,290 326,296 342,278" fill="none" class="s-acc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="342" cy="278" r="5" class="f-acc"/>
+</svg>
   <div><h2>Professional Pursuits: Data Expertise</h2>
   <p>In my professional life, I am deeply engrossed in the world of data analytics. I don't just see numbers; I see stories, challenges, and solutions.</p>
   <p>My career is built on transforming complex data into clear, problem-solving decisions. This requires a blend of analytical skills and creative thinking, which I've developed and refined over years of experience.</p></div>
  </div></section>
 
  <section class="reveal"><div class="card flip">
-  <img src="assets/images/image05.jpg" alt="Illustration of data driving decisions" loading="lazy" width="1024" height="1024">
+  <svg class="art" viewBox="0 0 400 400" role="img" aria-label="Diagram showing messy data flowing through cleaning and analysis into an insight and a decision" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" class="f-mut"/></marker></defs>
+<circle cx="70" cy="108" r="3" class="f-mut" opacity=".60"/><circle cx="101" cy="89" r="3" class="f-mut" opacity=".39"/><circle cx="42" cy="121" r="5" class="f-mut" opacity=".53"/><circle cx="137" cy="77" r="3" class="f-mut" opacity=".68"/><circle cx="108" cy="116" r="4" class="f-mut" opacity=".46"/><circle cx="53" cy="103" r="3" class="f-mut" opacity=".36"/><circle cx="122" cy="103" r="4" class="f-mut" opacity=".47"/><circle cx="61" cy="109" r="4" class="f-mut" opacity=".58"/><circle cx="51" cy="147" r="4" class="f-mut" opacity=".59"/><circle cx="104" cy="101" r="3" class="f-mut" opacity=".50"/><circle cx="100" cy="105" r="3" class="f-mut" opacity=".70"/><circle cx="78" cy="70" r="4" class="f-mut" opacity=".54"/><circle cx="137" cy="135" r="3" class="f-mut" opacity=".61"/><circle cx="94" cy="146" r="4" class="f-mut" opacity=".62"/><circle cx="97" cy="90" r="3" class="f-mut" opacity=".54"/><circle cx="73" cy="75" r="3" class="f-mut" opacity=".37"/><circle cx="99" cy="150" r="4" class="f-mut" opacity=".68"/><circle cx="108" cy="152" r="4" class="f-mut" opacity=".56"/><circle cx="58" cy="156" r="3" class="f-mut" opacity=".39"/><circle cx="92" cy="95" r="5" class="f-mut" opacity=".63"/><circle cx="75" cy="93" r="4" class="f-mut" opacity=".62"/><circle cx="135" cy="145" r="4" class="f-mut" opacity=".70"/>
+<line x1="160" y1="120" x2="200" y2="120" class="s-mut" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="214" y="60" width="146" height="120" rx="10" class="f-card s-line"/>
+<path d="M230 160L256 138L278 148L306 112L336 90 L336 160z" class="f-acc" opacity=".18"/>
+<polyline points="230,160 256,138 278,148 306,112 336,90" fill="none" class="s-acc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="62" cy="270" r="30" class="f-card s-acc" stroke-width="2.5"/><circle cx="154" cy="270" r="30" class="f-card s-acc" stroke-width="2.5"/><circle cx="246" cy="270" r="30" class="f-card s-acc" stroke-width="2.5"/><circle cx="338" cy="270" r="30" class="f-card s-acc" stroke-width="2.5"/><line x1="96" y1="270" x2="116" y2="270" class="s-mut" stroke-width="2" marker-end="url(#ah)"/><line x1="188" y1="270" x2="208" y2="270" class="s-mut" stroke-width="2" marker-end="url(#ah)"/><line x1="280" y1="270" x2="300" y2="270" class="s-mut" stroke-width="2" marker-end="url(#ah)"/><g class="s-acc" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="62" cy="260" rx="12" ry="5"/><path d="M50 260v20a12 5 0 0 0 24 0v-20"/><path d="M50 270a12 5 0 0 0 24 0"/>
+<path d="M140 258h28l-10 13v13l-8-4v-9z"/>
+<path d="M236 284v-10M246 284v-20M256 284v-30"/>
+<path d="M326 271l8 8 14-17"/></g><text x="62" y="326" text-anchor="middle" class="t">Data</text><text x="154" y="326" text-anchor="middle" class="t">Clean</text><text x="246" y="326" text-anchor="middle" class="t">Insight</text><text x="338" y="326" text-anchor="middle" class="t">Decision</text>
+</svg>
   <div><h2>Data and Decision Making: Bridging the Gap</h2>
   <p>A significant part of my expertise is translating data into meaningful insights for informed decision-making. In a world that increasingly relies on data, this skill is indispensable.</p>
   <p>I work to make data not just comprehensible but also intuitive, aiding decision-makers in navigating through the complexities of data-driven strategies.</p></div>
  </div></section>
 
  <section class="reveal"><div class="card">
-  <img src="assets/images/image07.jpg" alt="Illustration of AI" loading="lazy" width="1024" height="1024">
+  <svg class="art" viewBox="0 0 400 400" role="img" aria-label="Illustration of a neural network with input, hidden and output layers, and sparkles" xmlns="http://www.w3.org/2000/svg">
+<line x1="80" y1="110" x2="200" y2="88" class="s-line" stroke-width="1.2"/><line x1="80" y1="110" x2="200" y2="144" class="s-line" stroke-width="1.2"/><line x1="80" y1="110" x2="200" y2="200" class="s-line" stroke-width="1.2"/><line x1="80" y1="110" x2="200" y2="256" class="s-line" stroke-width="1.2"/><line x1="80" y1="110" x2="200" y2="312" class="s-line" stroke-width="1.2"/><line x1="80" y1="177" x2="200" y2="88" class="s-line" stroke-width="1.2"/><line x1="80" y1="177" x2="200" y2="144" class="s-line" stroke-width="1.2"/><line x1="80" y1="177" x2="200" y2="200" class="s-acc" stroke-width="2.5"/><line x1="80" y1="177" x2="200" y2="256" class="s-line" stroke-width="1.2"/><line x1="80" y1="177" x2="200" y2="312" class="s-line" stroke-width="1.2"/><line x1="80" y1="244" x2="200" y2="88" class="s-line" stroke-width="1.2"/><line x1="80" y1="244" x2="200" y2="144" class="s-line" stroke-width="1.2"/><line x1="80" y1="244" x2="200" y2="200" class="s-line" stroke-width="1.2"/><line x1="80" y1="244" x2="200" y2="256" class="s-acc" stroke-width="2.5"/><line x1="80" y1="244" x2="200" y2="312" class="s-line" stroke-width="1.2"/><line x1="80" y1="311" x2="200" y2="88" class="s-line" stroke-width="1.2"/><line x1="80" y1="311" x2="200" y2="144" class="s-line" stroke-width="1.2"/><line x1="80" y1="311" x2="200" y2="200" class="s-line" stroke-width="1.2"/><line x1="80" y1="311" x2="200" y2="256" class="s-line" stroke-width="1.2"/><line x1="80" y1="311" x2="200" y2="312" class="s-line" stroke-width="1.2"/><line x1="200" y1="88" x2="320" y2="150" class="s-line" stroke-width="1.2"/><line x1="200" y1="88" x2="320" y2="250" class="s-line" stroke-width="1.2"/><line x1="200" y1="144" x2="320" y2="150" class="s-line" stroke-width="1.2"/><line x1="200" y1="144" x2="320" y2="250" class="s-line" stroke-width="1.2"/><line x1="200" y1="200" x2="320" y2="150" class="s-acc" stroke-width="2.5"/><line x1="200" y1="200" x2="320" y2="250" class="s-line" stroke-width="1.2"/><line x1="200" y1="256" x2="320" y2="150" class="s-line" stroke-width="1.2"/><line x1="200" y1="256" x2="320" y2="250" class="s-acc" stroke-width="2.5"/><line x1="200" y1="312" x2="320" y2="150" class="s-line" stroke-width="1.2"/><line x1="200" y1="312" x2="320" y2="250" class="s-line" stroke-width="1.2"/><circle cx="80" cy="110" r="13" class="f-card s-acc" stroke-width="2.5"/><circle cx="80" cy="177" r="13" class="f-card s-acc" stroke-width="2.5"/><circle cx="80" cy="244" r="13" class="f-card s-acc" stroke-width="2.5"/><circle cx="80" cy="311" r="13" class="f-card s-acc" stroke-width="2.5"/><circle cx="200" cy="88" r="13" class="f-card s-acc" stroke-width="2.5"/><circle cx="200" cy="144" r="13" class="f-card s-acc" stroke-width="2.5"/><circle cx="200" cy="200" r="13" class="f-card s-acc" stroke-width="2.5"/><circle cx="200" cy="256" r="13" class="f-card s-acc" stroke-width="2.5"/><circle cx="200" cy="312" r="13" class="f-card s-acc" stroke-width="2.5"/><circle cx="320" cy="150" r="17" class="f-card s-acc" stroke-width="2.5"/><circle cx="320" cy="250" r="17" class="f-card s-acc" stroke-width="2.5"/><circle cx="320" cy="150" r="8" class="f-acc"/><circle cx="320" cy="250" r="8" class="f-acc" opacity=".5"/><path d="M350 40Q350 62 372 62Q350 62 350 84Q350 62 328 62Q350 62 350 40z" class="f-acc"/><path d="M300 30Q300 40 310 40Q300 40 300 50Q300 40 290 40Q300 40 300 30z" class="f-acc"/><path d="M52 42Q52 54 64 54Q52 54 52 66Q52 54 40 54Q52 54 52 42z" class="f-acc"/>
+<text x="80" y="362" text-anchor="middle" class="t">Data</text><text x="200" y="362" text-anchor="middle" class="t">Model</text><text x="320" y="362" text-anchor="middle" class="t">Action</text>
+</svg>
   <div><h2>AI Era</h2>
   <p>Additionally, my enthusiasm for AI models significantly shapes my professional journey. I am passionate about utilizing AI to simplify and enhance daily life, both at work and in personal spaces.</p>
   <p>The transformative power of AI in converting data into practical actions excites me, and I’m thrilled to contribute to this evolving field...</p></div>
